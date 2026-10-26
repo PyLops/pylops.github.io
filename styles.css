@@ -940,3 +940,9 @@ h3 {
     opacity: 1;
   }
 }
+
+.side-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}

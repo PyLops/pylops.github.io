@@ -6,7 +6,7 @@
     <title>PyLops | Linear Operators for Inverse Problems</title>
     <meta
       name="description"
-      content="PyLops is an open-source, backend-agnostic, matrix-free Python library of linear operators and inverse problem solvers."
+      content="PyLops is an open-source, backend-agnostic, matrix-free Python library of operators and state-of-the-art solvers."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -24,7 +24,7 @@
       <p class="eyebrow">PyLops</p>
       <h1>Matrix-free linear operators for large-scale inverse problems.</h1>
       <p class="lead">
-        An open-source, backend-agnostic, collection of composable linear
+        An open-source, backend-agnostic, collection of composable linear and proximal
         operators and state-of-the-art solvers for practical scientific workflows.
       </p>
       <a
@@ -124,6 +124,23 @@
             <p>
               Community-driven and affiliated with NumFOCUS, with strong focus
               on transparent development.
+            </p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="5" y="8" width="14" height="10" rx="2"></rect>
+                <path d="M12 8V5"></path>
+                <circle cx="12" cy="4" r="1"></circle>
+                <circle cx="9.5" cy="12.5" r="1"></circle>
+                <circle cx="14.5" cy="12.5" r="1"></circle>
+                <path d="M9.5 15.5h5"></path>
+              </svg>
+            </span>
+            <h3>For Humans and Agents</h3>
+            <p>
+              Built for people and AI agents alike, with an MCP server,
+              user and developer skills, and a benchmarks suite.
             </p>
           </article>
         </div>
@@ -240,7 +257,7 @@
       </section>
 
       <section class="section reveal" id="links">
-        <h2>Explore our projects</h2>
+        <h2>Explore our libraries</h2>
         <p class="links-subtitle">Official links and project stats.</p>
         
         <div class="project-links">
@@ -586,6 +603,75 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="side-projects">
+        <h2>Our side projects</h2>
+        <p class="links-subtitle">
+          Tools for benchmarking, and for humans and agents working with PyLops.
+        </p>
+        <div class="feature-grid">
+          <a
+            class="feature-card side-card"
+            href="http://github.com/pyLops/pylops-asv"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open pylops-asv GitHub page"
+          >
+            <span class="feature-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="13" r="7"></circle><path d="M12 13l3-3M10 4h4"></path>
+              </svg>
+            </span>
+            <h3>pylops-asv</h3>
+            <p>Performance benchmarking of PyLops operators over time with airspeed velocity (ASV).</p>
+          </a>
+          <a
+            class="feature-card side-card"
+            href="http://github.com/pyLops/pylops-benchmarks"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open pylops-benchmarks GitHub page"
+          >
+            <span class="feature-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 19h16"></path><path d="M7 16v-5M12 16V7M17 16v-8"></path>
+              </svg>
+            </span>
+            <h3>pylops-benchmarks</h3>
+            <p>Quality benchmarking of PyLops operators and solvers across use-cases.</p>
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://github.com/PyLops/pylops-mcp"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open pylops-mcp GitHub page"
+          >
+            <span class="feature-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="5" y="8" width="14" height="10" rx="2"></rect><path d="M9 8V5M15 8V5M12 18v2"></path>
+              </svg>
+            </span>
+            <h3>pylops-mcp</h3>
+            <p>An MCP server that gives AI agents access to PyLops operators, solvers and docs.</p>
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://github.com/pyLops/pylops-agent-skills"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Open pylops-agent-skills GitHub page"
+          >
+            <span class="feature-logo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 4l2.2 5.8L20 12l-5.8 2.2L12 20l-2.2-5.8L4 12l5.8-2.2z"></path>
+              </svg>
+            </span>
+            <h3>pylops-agent-skills</h3>
+            <p>User skills that teach AI agents how to work with PyLops like a pro.</p>
+          </a>
         </div>
       </section>
     </main>
