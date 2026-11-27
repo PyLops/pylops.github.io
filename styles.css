@@ -298,6 +298,23 @@ h3 {
   color: var(--muted);
 }
 
+.agentic-text {
+  margin: 0;
+  color: var(--muted);
+}
+
+.agentic-demo {
+  margin: 1.5rem 0 0;
+}
+
+#agentic-video {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #000;
+}
+
 .activity-feed {
   border: 1px solid var(--line);
   border-radius: 12px;

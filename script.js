@@ -846,3 +846,12 @@ if (document.readyState === "loading") {
 } else {
   initPageData();
 }
+
+// Agentic AI section: show one of the demo videos at random on each visit.
+(() => {
+  const video = document.getElementById("agentic-video");
+  if (!video) return;
+  const demos = ["deblending", "deblurring", "mri", "poststack"];
+  const pick = demos[Math.floor(Math.random() * demos.length)];
+  video.src = `./assets/pylops_mcp_skills_${pick}_demo.mp4#t=1`;
+})();

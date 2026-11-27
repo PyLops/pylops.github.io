@@ -22,11 +22,7 @@
     </button>
     <header class="site-header section reveal">
       <p class="eyebrow">PyLops</p>
-      <h1>Matrix-free linear operators for large-scale inverse problems.</h1>
-      <p class="lead">
-        An open-source, backend-agnostic, collection of composable linear and proximal
-        operators and state-of-the-art solvers for practical scientific workflows.
-      </p>
+      <h1>Matrix-free, large-scale inverse problems for humans (and agents)</h1>
       <a
         class="cta cta-primary"
         href="https://github.com/pylops/"
@@ -39,10 +35,33 @@
     </header>
 
     <main>
+      <section class="section reveal" id="open-source">
+        <h2>Open-source first</h2>
+        <p class="agentic-text">
+          PyLops is community-driven and affiliated with
+          <a
+            href="https://numfocus.org/sponsored-projects/affiliated-projects"
+            target="_blank"
+            rel="noreferrer"
+            >NumFOCUS</a
+          >. Development
+          happens in the open on GitHub: design decisions, issues and pull
+          requests are discussed publicly, and contributions from academia and
+          industry are welcome. This transparency keeps the library
+          reliable, reproducible and shaped by the people who use it.
+        </p>
+      </section>
+
       <section class="section reveal" id="features">
         <h2>Key features</h2>
         <div class="feature-grid">
-          <article class="feature-card">
+          <a
+            class="feature-card side-card"
+            href="https://pylops.readthedocs.io/en/stable/index.html#terminology"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about Matrix-free operators"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <rect x="3.5" y="4.5" width="17" height="15" rx="2"></rect>
@@ -54,8 +73,14 @@
               Represent operators by forward and adjoint matrix-vector products
               instead of explicit matrices.
             </p>
-          </article>
-          <article class="feature-card">
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://medium.com/@matteoravasi/python-is-slow-solving-large-scale-inverse-problem-with-mpi-accelerated-multi-gpus-2dafc66b1db2"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about Large-scale ready"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <path d="M4 19h16"></path>
@@ -68,8 +93,14 @@
               Designed for problems where explicit matrices are prohibitive in
               memory and compute footprint.
             </p>
-          </article>
-          <article class="feature-card">
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://pylops.readthedocs.io/en/stable/addingsolver.html"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about State-of-the-art solvers"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <path d="M5 9h5V4"></path>
@@ -83,8 +114,14 @@
               Includes iterative methods for least-squares and
               proximal optimization.
             </p>
-          </article>
-          <article class="feature-card">
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://pylops.readthedocs.io/en/stable/adding.html"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about Extensible base operators"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <circle cx="12" cy="12" r="3"></circle>
@@ -97,8 +134,14 @@
               <code>ProxOperator</code> base classes inspired
               by SciPy and easy to extend.
             </p>
-          </article>
-          <article class="feature-card">
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://pylops.readthedocs.io/en/stable/gpu.html"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about Backend-agnostic design"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <path d="M7 7h10v4H7z"></path>
@@ -112,21 +155,14 @@
               Uses an idiomatic approach to provide support
               for multiple computational backends (NumPy / CuPy / JAX).
             </p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-logo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="8"></circle>
-                <path d="M4 12h16M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16"></path>
-              </svg>
-            </span>
-            <h3>Open-source driven</h3>
-            <p>
-              Community-driven and affiliated with NumFOCUS, with strong focus
-              on transparent development.
-            </p>
-          </article>
-          <article class="feature-card">
+          </a>
+          <a
+            class="feature-card side-card"
+            href="https://github.com/pyLops/pylops-mcp"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Learn more about For Humans and Agents"
+          >
             <span class="feature-logo" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <rect x="5" y="8" width="14" height="10" rx="2"></rect>
@@ -142,8 +178,29 @@
               Built for people and AI agents alike, with an MCP server,
               user and developer skills, and a benchmarks suite.
             </p>
-          </article>
+          </a>
         </div>
+      </section>
+
+      <section class="section reveal" id="agentic">
+        <h2>Agentic AI</h2>
+        <p class="agentic-text">
+          PyLops enters the agentic era. With modular libraries, clear-cut MCP
+          tools and opinionated skills, you can now simply
+          <em>talk inverse problems</em> to your favourite coding agent:
+          describe your data and goal in plain language, and let the agent
+          build operators, pick solvers and run the inversion for you.
+        </p>
+        <figure class="agentic-demo">
+          <video
+            id="agentic-video"
+            controls
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+        </figure>
       </section>
 
       <section class="section reveal" id="domains">
@@ -678,10 +735,7 @@
 
     <footer class="site-footer section reveal">
       <p>
-        © Copyright 2026, PyLops Development Team. Created with the help of
-        <a href="https://cursor.com" target="_blank" rel="noreferrer"
-          >Cursor</a
-        >.
+        © Copyright 2026, PyLops Development Team.
       </p>
     </footer>
 
